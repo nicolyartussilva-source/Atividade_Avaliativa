@@ -8,7 +8,12 @@ def calcular_retorno(tipo, valor):
     elif tipo == 3:
         return valor * random.uniform(0.01, 0.05)
     return 0
-    
+
+def mostrar_resultado(valor_final, retorno):
+    print(f"\n📈 Retorno do investimento: R$ {retorno:.2f}")
+    print(f"\n💰 Resultado Final: R$ {valor_final:.2f}")
+    print("-" * 30)
+
 def bemvindo():
     print("💰 BEM-VINDO AO SIMULADOR INVEST-EASY 💰")
     print("Escolha uma opção:")
@@ -28,12 +33,12 @@ def bemvindo():
             
         retorno = calcular_retorno(tipo_investimento, valor_investimento)
         valor_final = valor_investimento + retorno
-        print(f"\n📈 Retorno do investimento: R$ {retorno:.2f}")
-        print(f"\n💰 Resultado Final: R$ {valor_final:.2f}")
-        print("-" * 30)
+        mostrar_resultado(valor_final, retorno)
+
 
     elif opcao == 2:
         print("Obrigado por usar o Simulador Invest-Easy! Até a próxima!")
+
     
     
 
